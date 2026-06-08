@@ -1,0 +1,32 @@
+# --- Environment & Secret files ---
+# Non committare mai le tue credenziali o file di configurazione con password
+*.env
+*.key
+*.pem
+secrets/
+config/local/
+
+# --- Execution Logs ---
+# Escludi i log generati dal sistema per evitare di inquinare la repo
+*.log
+logs/
+output/
+temp/
+
+# --- Compiled/Binary files ---
+# Se il tuo repository contiene binari, valuta se tenerli o meno
+# bin/
+# *.so
+# *.o
+
+# --- System & IDE files ---
+# File di sistema e configurazioni di editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Backup files ---
+*.bak
+*.tmp
